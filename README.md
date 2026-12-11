@@ -20,7 +20,7 @@ Collection of LeetCode solutions and DSA practice problems.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/abhigurav45/DSA-Leetcode/tree/master/0001-two-sum) |
-## Linked List 
+## Linked List  
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/abhigurav45/DSA-Leetcode/tree/master/0002-add-two-numbers) |
