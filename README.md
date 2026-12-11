@@ -5,7 +5,7 @@ Collection of LeetCode solutions and DSA practice problems.
 # LeetCode Topics
 ## Hash Table
 |  |
-| ------- |
+| ------- | 
 | [0001-two-sum](https://github.com/abhigurav45/DSA-Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/abhigurav45/DSA-Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 ## String
